@@ -35,7 +35,7 @@
         <repository>
             <id>github</id>
             <!-- TODO: замените на ваши значнения -->
-            <url>https://maven.pkg.github.com/maminprogrammer/06_03-java</url>
+            <url>https://maven.pkg.github.com/maminprogrammer/06_03_java</url>
         </repository>
     </distributionManagement>
 </project>
